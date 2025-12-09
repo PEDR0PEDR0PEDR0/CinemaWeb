@@ -1,0 +1,55 @@
+{
+  "filmes": [
+    {
+      "id": "1be3",
+      "titulo": "AVATAR",
+      "sinopse": "aaaaaaaaaaaaaaaa",
+      "duracao": 155,
+      "classificacao": "12",
+      "elenco": "",
+      "genero": "Ação",
+      "dataInicioExibicao": "2025-12-09",
+      "dataFinalExibicao": "2025-12-09"
+    }
+  ],
+  "salas": [
+    {
+      "id": "81c9",
+      "numero": 15,
+      "capacidade": 55
+    }
+  ],
+  "sessoes": [
+    {
+      "id": "4cd0",
+      "filmeId": "1be3",
+      "salaId": "81c9",
+      "horarioExibicao": "2025-12-09T22:20"
+    }
+  ],
+  "ingressos": [
+    {
+      "id": "b7e2",
+      "sessaoId": "90d6",
+      "quantidade": 1,
+      "tipo": "inteira",
+      "valor": 30
+    },
+    {
+      "id": "2026",
+      "sessaoId": "90d6",
+      "quantidade": 1,
+      "tipo": "inteira",
+      "valor": 2955
+    },
+    {
+      "id": "6e4a",
+      "sessaoId": "4cd0",
+      "quantidade": 2,
+      "tipo": "inteira",
+      "valor": 103
+    }
+  ],
+  "pedidos": [],
+  "lanchecombos": []
+}
